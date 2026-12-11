@@ -1,0 +1,12 @@
+Content licence
+
+Copyright 2026 Christopher Herrera Magaña
+
+The paper (paper/index.html, paper/paper.pdf), the charts (charts/*.svg) and the synthetic task data
+(benchmark/suites/**) in this repository are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The code in this repository is licensed separately under the Apache License 2.0 (LICENSE).
+Third-party models, datasets and documents referred to in the paper keep their own licences and are not
+redistributed here.

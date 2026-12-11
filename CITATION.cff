@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this paper or benchmark, please cite it as below."
+type: dataset
+title: "Beyond General-Purpose LLMs: An Empirical Study of Specialist Decision Models for Enterprise AI"
+abstract: >-
+  Decision models score a fixed set of answer options and return probabilities instead of generating text. This paper and benchmark
+  compare two hosted decision models (Jev 1.14 and Microsoft-Decision-1.1), two open decision models used zero-shot (Strands Decider 2B
+  and Laya), deterministic rules and a general-purpose LLM on synthetic enterprise decision tasks, with pre-registered reliability bars,
+  Wilson intervals and cost per reliable outcome. Independent research; not peer reviewed.
+authors:
+  - given-names: Christopher
+    family-names: "Herrera Magaña"
+    orcid: "https://orcid.org/0009-0003-6291-393X"
+version: "1.0.0"
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25074652"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/christopherhm0029/decision-models-benchmark"
+keywords:
+  - decision models
+  - large language models
+  - model evaluation
+  - benchmark
+  - calibration
+  - inference cost
+  - Microsoft Foundry
+  - enterprise AI

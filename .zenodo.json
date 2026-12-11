@@ -1,0 +1,13 @@
+{
+  "title": "Beyond General-Purpose LLMs: An Empirical Study of Specialist Decision Models for Enterprise AI",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Independent research paper and open benchmark. Decision models score a fixed set of answer options and return probabilities instead of generating text. We ask, task by task, whether one is reliable enough to replace a general-purpose LLM or a set of rules in enterprise decisions, and what each reliable answer costs. Hosted decision models (Jev 1.14, Microsoft-Decision-1.1) matched the LLM on free-text classification (239/239 reliable) at about 30x and 80x lower cost per reliable answer, but no model reached the bar on the policy decision; open decision models used zero-shot were negative results. Synthetic data; small samples; results through gateways, not Microsoft Foundry deployments.</p><p>Disclosure: the author is employed by Microsoft. This is independent research, not Microsoft research, not endorsed by Microsoft or any vendor named, and not peer reviewed. Language-model agents assisted with code, data, drafting and checking.</p>",
+  "creators": [{"name": "Herrera Magaña, Christopher", "affiliation": "Independent researcher", "orcid": "0009-0003-6291-393X"}],
+  "keywords": ["decision models", "large language models", "model evaluation", "benchmark", "calibration", "inference cost", "Microsoft Foundry", "enterprise AI"],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "related_identifiers": [{"identifier": "https://github.com/christopherhm0029/decision-models-benchmark", "relation": "isSupplementedBy", "scheme": "url"}],
+  "notes": "Experiments ran on 28-29 Nov 2026 (study A and B) and 2 Oct 2026 (study C). Documentation facts were read on 10 Dec 2026. Licences: paper, charts and data CC BY 4.0; code Apache-2.0."
+}

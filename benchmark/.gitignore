@@ -1,0 +1,3 @@
+suites/*/results/*.json
+!suites/*/results/.keep
+__pycache__/

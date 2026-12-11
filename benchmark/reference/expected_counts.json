@@ -1,0 +1,217 @@
+{
+ "_note": "Per-task counts reported in the paper. decisions-v2: cases right in all three repetitions (rules: deterministic, one run). open-zero-shot: accuracy on 120 held-out cases, one run. Recorded 28-29 Nov 2026 (decisions-v2) and 28 Nov 2026 (open-zero-shot). Model results depend on the hosted model version and route at the time; a rerun may differ.",
+ "decisions-v2": {
+  "baseline/d1/T1": {
+   "reliable": 84,
+   "n": 120
+  },
+  "baseline/d1/T2": {
+   "reliable": 106,
+   "n": 120
+  },
+  "baseline/d1/T3": {
+   "reliable": 78,
+   "n": 88
+  },
+  "baseline/d1/T4": {
+   "reliable": 117,
+   "n": 120
+  },
+  "baseline/d1/T5": {
+   "reliable": 107,
+   "n": 120
+  },
+  "baseline/d1/T6": {
+   "reliable": 52,
+   "n": 58
+  },
+  "baseline/d2/T1": {
+   "reliable": 116,
+   "n": 119
+  },
+  "baseline/d2/T2": {
+   "reliable": 117,
+   "n": 119
+  },
+  "baseline/d2/T3": {
+   "reliable": 91,
+   "n": 91
+  },
+  "baseline/d2/T4": {
+   "reliable": 119,
+   "n": 119
+  },
+  "baseline/d2/T5": {
+   "reliable": 119,
+   "n": 119
+  },
+  "baseline/d2/T6": {
+   "reliable": 56,
+   "n": 56
+  },
+  "jev/d1/T1": {
+   "reliable": 120,
+   "n": 120
+  },
+  "jev/d1/T2": {
+   "reliable": 118,
+   "n": 120
+  },
+  "jev/d1/T3": {
+   "reliable": 85,
+   "n": 88
+  },
+  "jev/d1/T4": {
+   "reliable": 117,
+   "n": 120
+  },
+  "jev/d1/T5": {
+   "reliable": 108,
+   "n": 120
+  },
+  "jev/d1/T6": {
+   "reliable": 52,
+   "n": 58
+  },
+  "jev/d2/T1": {
+   "reliable": 119,
+   "n": 119
+  },
+  "jev/d2/T2": {
+   "reliable": 95,
+   "n": 119
+  },
+  "jev/d2/T3": {
+   "reliable": 81,
+   "n": 91
+  },
+  "jev/d2/T4": {
+   "reliable": 112,
+   "n": 119
+  },
+  "jev/d2/T5": {
+   "reliable": 99,
+   "n": 119
+  },
+  "jev/d2/T6": {
+   "reliable": 47,
+   "n": 56
+  },
+  "llm/d1/T1": {
+   "reliable": 120,
+   "n": 120
+  },
+  "llm/d1/T2": {
+   "reliable": 120,
+   "n": 120
+  },
+  "llm/d1/T3": {
+   "reliable": 80,
+   "n": 88
+  },
+  "llm/d1/T4": {
+   "reliable": 119,
+   "n": 120
+  },
+  "llm/d1/T5": {
+   "reliable": 94,
+   "n": 120
+  },
+  "llm/d1/T6": {
+   "reliable": 57,
+   "n": 58
+  },
+  "llm/d2/T1": {
+   "reliable": 119,
+   "n": 119
+  },
+  "llm/d2/T2": {
+   "reliable": 116,
+   "n": 119
+  },
+  "llm/d2/T3": {
+   "reliable": 80,
+   "n": 91
+  },
+  "llm/d2/T4": {
+   "reliable": 115,
+   "n": 119
+  },
+  "llm/d2/T5": {
+   "reliable": 97,
+   "n": 119
+  },
+  "llm/d2/T6": {
+   "reliable": 56,
+   "n": 56
+  },
+  "msd/d1/T1": {
+   "reliable": 120,
+   "n": 120
+  },
+  "msd/d1/T2": {
+   "reliable": 107,
+   "n": 120
+  },
+  "msd/d1/T3": {
+   "reliable": 84,
+   "n": 88
+  },
+  "msd/d1/T4": {
+   "reliable": 119,
+   "n": 120
+  },
+  "msd/d1/T5": {
+   "reliable": 101,
+   "n": 120
+  },
+  "msd/d1/T6": {
+   "reliable": 55,
+   "n": 58
+  },
+  "msd/d2/T1": {
+   "reliable": 119,
+   "n": 119
+  },
+  "msd/d2/T2": {
+   "reliable": 111,
+   "n": 119
+  },
+  "msd/d2/T3": {
+   "reliable": 83,
+   "n": 91
+  },
+  "msd/d2/T4": {
+   "reliable": 117,
+   "n": 119
+  },
+  "msd/d2/T5": {
+   "reliable": 91,
+   "n": 119
+  },
+  "msd/d2/T6": {
+   "reliable": 49,
+   "n": 56
+  }
+ },
+ "decisions-v2-models": {
+  "baseline": "bench/baselines.py",
+  "jev": "jev-1.14.0 via Vercel AI Gateway native endpoint",
+  "msd": "microsoft/microsoft-decision-1.1-20261117 via OpenRouter (Azure as provider)",
+  "llm": "gpt-6.1-terra, reasoning effort low, OpenAI Responses API"
+ },
+ "open-zero-shot": {
+  "rules": {
+   "accuracy": 0.875,
+   "n": 120
+  },
+  "laya": {
+   "accuracy": 0.2333,
+   "n": 120
+  },
+  "llm": {
+   "accuracy": 0.8917,
+   "n": 120
+  }
+ }
+}
